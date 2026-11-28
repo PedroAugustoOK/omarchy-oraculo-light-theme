@@ -2,9 +2,9 @@
 
 Um tema claro para Omarchy, com superfícies suaves, texto azul aço e detalhes em azul.
 
-![Arte de apresentação do tema Oráculo Light](preview.png)
+![Apresentação do tema Oráculo Light](preview.png)
 
-*A imagem acima é uma peça de apresentação, não uma captura da área de trabalho.*
+*Prévia ilustrativa com as cores e um wallpaper do tema.*
 
 Conheça também a versão complementar: [Oráculo](https://github.com/PedroAugustoOK/omarchy-oraculo-theme).
 
